@@ -1,4 +1,19 @@
-# Programación Funcional y Reactiva
+# La regla de Simpson
+
+La regla de Simpson es un método de integración numérica. En otras palabras, es la aproximación numérica de integrales definidas.
+
+La regla de Simpson es la siguiente:
+
+En ella,
+
+* f(x) es llamado el integrand.
+
+* a = es el límite inferior de integración.
+
+* b = es el límite superior de integración.
+
+
+## Actividad
 **1. Crear una función con nombre (integracion) que use el método de Simpson para calcular el valor aproximado de cualquier función . Se recomienda analizar lo siguiente:**
 
 *  El tipo de dato que devolverá la función integracion.
