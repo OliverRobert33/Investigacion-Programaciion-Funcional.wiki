@@ -34,6 +34,11 @@ Este método proporciona una aproximación más precisa de la integral definida 
 
 > Los parámetros que la función recibe son 3: "f" La función que se desea integrar y los límites inferior y superior de la integral definida "a" y "b".
 
+**3.  Calcula el error que se presenta en cada aproximación. El error es igual al valor absoluto de la resta entre el valor esperado y el valor obtenido, así:**
+
+![imagen](https://github.com/OliverRobert33/Investigacion-Programaciion-Funcional/assets/115806636/c9618cf6-5fb7-4c90-9f80-7ed6a0f99b1b)
+
+
 ## Explicación del Código
 
 `scala: def integracion(f: Double => Double, a:Double, b:Double): Double =
