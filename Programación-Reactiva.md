@@ -19,6 +19,8 @@ Imagina que sigues un canal de YouTube como usuario. En este escenario, el canal
 
 ### Patrón Observer
 
+Es un patrón de diseño
+
 ### ventajas / desventajas
 
 ### Frameworks reactivos ⇒ En diferentes lenguajes
@@ -26,3 +28,8 @@ Imagina que sigues un canal de YouTube como usuario. En este escenario, el canal
 ### Operadores
 
 Un ejemplo sencillo en donde se use Programación Reactiva.## ## ## ## ## 
+
+
+https://www.youtube.com/watch?v=tUB3rNsMYAk&pp=ygUoUHJvZ3JhbWNpb24gcmVhY3RpdmEgbWFuaWZpZXN0byByZWFjdGl2bw%3D%3D
+
+https://www.reactivemanifesto.org/es
