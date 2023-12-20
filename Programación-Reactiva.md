@@ -1,5 +1,3 @@
-# Programación reactiva
- 
 ##  ¿Qué es la programación reactiva?
 
 La programación reactiva es un paradigma de programación que se centra en el manejo de flujos de datos asíncronos y en la propagación eficiente de cambios. En lugar de adoptar un enfoque donde un componente debe preguntar repetidamente si ha ocurrido un cambio, la programación reactiva se basa en la idea de que los cambios en los datos deben notificar automáticamente a los interesados.
